@@ -23,6 +23,10 @@ When I started looking into hacking a Nest I quickly found [NoLongerEvil-Thermos
 
 From there I found [nest-gallery](https://github.com/jasongraphix/nest-gallery) which was a vibe coded image gallery built on top of the unlocked environment. This was basically a proof of concept that all the features I needed could be implemented.
 
+The Nest is basically a fully functional Linux PC with a WiFi. The display, ring, and button are all represented as files, so interacting with them isn't too complicated.
+
+**Word of warning.** I found the unlock process for the gen1 Nest a bit tricky. You need to [disassemble it and use a small piece of metal to connect two resistors on the PCB](https://docs.nolongerevil.com/hosted/installation#gen-1-teardown-&-contact-bridge-method). While holding that connection, you need to plug in the mini USB. While there's nothing particularly complicated, it was pretty fiddly and I could see it being prohibitively difficult for folks not used to working with circuit boards.
+
 There's already open source libraries for controlling the Hatch nightlight my daughter uses, so now I just needed to put these pieces together.
 
 I decided to go with the following architecture:
