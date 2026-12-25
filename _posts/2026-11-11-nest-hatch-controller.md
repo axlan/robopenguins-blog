@@ -52,3 +52,15 @@ With my plan in mind, I generated the actual code using Claude Opus 5.5 . Since 
 Down the road it would be simple to use this project to control other things around the house. This is similar to have I've used [this toy controller]({% post_url 2023-04-12-toy-controller %}) for a bunch of projects.
 
 Since I can pick up a gen 1 Nest for $20 off Ebay, I might be tempted if another use came to mind.
+
+# Update
+
+After a few weeks of use, I decided to add a new feature. To help my daughter stay patient when she wakes up in the morning.
+
+I made long pressing bring up a menu to let her send me an emoji. I then used home assistant to turn this into an Android notification I can send a response from.
+
+<iframe width="1000" height="515" src="https://www.youtube.com/embed/Bv8zQNOcXms" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Here's a screenshot of the notification:
+
+[<img class="center" src="{{ site.image_host }}/2026/nest_hatch/phone_notification.thumb.webp">]({{ site.image_host }}/2026/nest_hatch/phone_notification.png)
